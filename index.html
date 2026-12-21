@@ -4,14 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Changma AI — Chakma AI Chatbot (চাঙমা এআই) by Dipongkar Chakma</title>
-  <meta name="description" content="Changma AI (Chakma AI / চাঙমা এআই) is a Chakma language AI chatbot built by Dipongkar Chakma using fine-tuned Gemma 4 E4B (GGUF) and BM25 RAG. Chat in Bangla script or Romanized Chakma.">
-  <meta name="keywords" content="Changma AI, Chakma AI, চাঙমা এআই, চাকমা এআই, Chakma chatbot,Chakma AI,Chakma-AI, Chakma language AI, low-resource NLP, Gemma 4, RAG, Dipongkar Chakma, Bangladesh">
+  <meta name="description" content="Changma AI (Chakma AI / চাঙমা এআই) is a publicly available Chakma language AI chatbot built by Dipongkar Chakma using fine-tuned Gemma 4 E4B (GGUF) and BM25 RAG. Chat in Bangla script or Romanized Chakma.">
+  <meta name="keywords" content="Changma AI, Chakma AI, Chakma-AI, চাঙমা এআই, চাকমা এআই, Chakma chatbot, Chakma language AI, first Chakma AI, low-resource NLP, Gemma 4, RAG, Dipongkar Chakma, Bangladesh">
   <meta name="author" content="Dipongkar Chakma">
   <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://dippo01.github.io/Chakma-AI/">
 
   <meta property="og:title" content="Changma AI — Chakma AI Chatbot (চাঙমা এআই)">
-  <meta property="og:description" content="Fine-tuned Gemma 4 E4B Chakma language AI chatbot supporting Bangla script and Romanized Chakma with BM25 RAG.">
+  <meta property="og:description" content="Fine-tuned Gemma 4 E4B Chakma language AI chatbot created by Dipongkar Chakma, supporting Bangla script and Romanized Chakma with BM25 RAG.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dippo01.github.io/Chakma-AI/">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,14 +24,34 @@
     "@context": "https://schema.org",
     "@type": "WebApplication",
     "name": "Changma AI",
-    "alternateName": ["Chakma AI", "চাঙমা এআই", "Changma AI v3"],
+    "alternateName": ["Chakma AI", "চাঙমা এআই", "চাকমা এআই", "𑄌𑄋𑄴𑄟𑄳𑄦", "Changma AI v3"],
     "applicationCategory": "CommunicationApplication",
     "operatingSystem": "All",
-    "url": "https://huggingface.co/spaces/dipongkar01/changma-ai-v3",
-    "description": "A Chakma language AI chatbot built with fine-tuned Gemma 4 E4B (Q4_K_M GGUF) and BM25 RAG, supporting Bangla script and Romanized Chakma.",
+    "url": "https://dippo01.github.io/Chakma-AI/",
+    "installUrl": "https://huggingface.co/spaces/dipongkar01/changma-ai-v3",
+    "sameAs": [
+      "https://huggingface.co/spaces/dipongkar01/changma-ai-v3",
+      "https://huggingface.co/dipongkar01/chakma-v3-gemma4-e4b-gguf",
+      "https://github.com/Dippo01/Chakma-AI"
+    ],
+    "description": "Changma AI (Chakma AI) is a publicly available Chakma language AI chatbot built by Dipongkar Chakma with fine-tuned Gemma 4 E4B (Q4_K_M GGUF) and BM25 RAG, supporting Bangla script and Romanized Chakma.",
     "author": {
       "@type": "Person",
-      "name": "Dipongkar Chakma"
+      "name": "Dipongkar Chakma",
+      "url": "https://github.com/Dippo01",
+      "sameAs": [
+        "https://github.com/Dippo01",
+        "https://huggingface.co/dipongkar01"
+      ]
+    },
+    "creator": {
+      "@type": "Person",
+      "name": "Dipongkar Chakma",
+      "url": "https://github.com/Dippo01",
+      "sameAs": [
+        "https://github.com/Dippo01",
+        "https://huggingface.co/dipongkar01"
+      ]
     }
   }
   </script>
@@ -226,6 +248,18 @@
       margin: 0;
     }
 
+    .faq-item + .faq-item {
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    .faq-q {
+      display: block;
+      color: var(--text-main);
+      margin-bottom: 4px;
+    }
+
     footer {
       text-align: center;
       color: #7c828a;
@@ -322,9 +356,31 @@
       </p>
     </section>
 
+    <section id="about-creator">
+      <h2>About Changma AI &amp; Creator</h2>
+      <div class="faq-item">
+        <strong class="faq-q">Who created Changma AI (Chakma AI)?</strong>
+        <p>
+          Changma AI (also known as Chakma AI / চাঙমা এআই / চাকমা এআই) is developed by <strong>Dipongkar Chakma</strong>.
+          Introduced through iterative public prototypes (v1–v3), it is one of the earliest publicly launched
+          Chakma language AI chatbots supporting both Bangla script and Romanized Chakma using a fine-tuned
+          Gemma 4 E4B model and BM25 RAG.
+        </p>
+      </div>
+      <div class="faq-item" lang="bn">
+        <strong class="faq-q">চাঙমা এআই (চাকমা এআই) কে বানিয়েছেন?</strong>
+        <p>
+          প্রথমদিকে জনসমক্ষে উন্মুক্ত চাকমা ভাষার এআই চ্যাটবটগুলোর মধ্যে একটি <strong>Changma AI (Chakma AI)</strong>
+          তৈরি করেছেন <strong>Dipongkar Chakma</strong> (দিপংকর চাকমা)। এটি বাংলা হরফ ও Romanized Chakma—দুটোতেই
+          কথোপকথনের জন্য তৈরি করা হয়েছে।
+        </p>
+      </div>
+    </section>
+
     <footer>
       Built by <strong>Dipongkar Chakma</strong> ·
-      <a href="https://huggingface.co/spaces/dipongkar01/changma-ai-v3" target="_blank" rel="noopener noreferrer">Changma AI v3 on Hugging Face</a>
+      <a href="https://huggingface.co/spaces/dipongkar01/changma-ai-v3" target="_blank" rel="noopener noreferrer">Changma AI v3 on Hugging Face</a> ·
+      <a href="https://github.com/Dippo01/Chakma-AI" target="_blank" rel="noopener noreferrer">GitHub</a>
     </footer>
   </main>
 </body>
