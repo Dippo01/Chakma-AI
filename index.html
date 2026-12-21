@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Changma AI — Chakma AI Chatbot (চাঙমা এআই) by Dipongkar Chakma</title>
+  <meta name="description" content="Changma AI (Chakma AI / চাঙমা এআই) is a Chakma language AI chatbot built by Dipongkar Chakma using fine-tuned Gemma 4 E4B (GGUF) and BM25 RAG. Chat in Bangla script or Romanized Chakma.">
+  <meta name="keywords" content="Changma AI, Chakma AI, চাঙমা এআই, চাকমা এআই, Chakma chatbot,Chakma AI,Chakma-AI, Chakma language AI, low-resource NLP, Gemma 4, RAG, Dipongkar Chakma, Bangladesh">
+  <meta name="author" content="Dipongkar Chakma">
+  <meta name="robots" content="index, follow">
+
+  <meta property="og:title" content="Changma AI — Chakma AI Chatbot (চাঙমা এআই)">
+  <meta property="og:description" content="Fine-tuned Gemma 4 E4B Chakma language AI chatbot supporting Bangla script and Romanized Chakma with BM25 RAG.">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Noto+Sans+Chakma&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Changma AI",
+    "alternateName": ["Chakma AI", "চাঙমা এআই", "Changma AI v3"],
+    "applicationCategory": "CommunicationApplication",
+    "operatingSystem": "All",
+    "url": "https://huggingface.co/spaces/dipongkar01/changma-ai-v3",
+    "description": "A Chakma language AI chatbot built with fine-tuned Gemma 4 E4B (Q4_K_M GGUF) and BM25 RAG, supporting Bangla script and Romanized Chakma.",
+    "author": {
+      "@type": "Person",
+      "name": "Dipongkar Chakma"
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-main: #131314;
+      --bg-card: #1e1f22;
+      --bg-hover: #282a2e;
+      --border: rgba(255, 255, 255, 0.09);
+      --text-main: #ececec;
+      --text-muted: #9aa0a6;
+      --grad: linear-gradient(135deg, #4f8ef7 0%, #9b72cb 50%, #d96570 100%);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: var(--bg-main);
+      color: var(--text-main);
+      font-family: 'Inter', 'Hind Siliguri', 'Noto Sans Chakma', sans-serif;
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 24px 20px 48px;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.15rem;
+    }
+
+    .sparkle {
+      background: var(--grad);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      font-size: 1.35rem;
+    }
+
+    .badge {
+      font-size: 0.72rem;
+      font-weight: 500;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: rgba(155, 114, 203, 0.16);
+      color: #c5a3f5;
+      border: 1px solid rgba(155, 114, 203, 0.35);
+    }
+
+    .hero {
+      text-align: center;
+      padding: 58px 0 42px;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 14px;
+      background: var(--grad);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      max-width: 620px;
+      margin: 0 auto 28px;
+      color: var(--text-muted);
+      font-size: 1.05rem;
+    }
+
+    .cta-row {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 24px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.96rem;
+      transition: transform 0.15s ease, opacity 0.15s ease, background 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--grad);
+      color: #ffffff;
+    }
+
+    .btn-secondary {
+      background: var(--bg-card);
+      color: var(--text-main);
+      border: 1px solid var(--border);
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      opacity: 0.94;
+    }
+
+    .btn-secondary:hover {
+      background: var(--bg-hover);
+    }
+
+    section {
+      margin-top: 34px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      margin-bottom: 12px;
+      color: var(--text-main);
+    }
+
+    section p {
+      color: #d4d7dc;
+      margin-bottom: 10px;
+    }
+
+    section p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      padding-left: 20px;
+      color: #d4d7dc;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px;
+      margin-top: 12px;
+    }
+
+    .mini-card {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+    }
+
+    .mini-card h3 {
+      font-size: 0.98rem;
+      margin-bottom: 6px;
+      color: #93c5fd;
+    }
+
+    .mini-card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    footer {
+      text-align: center;
+      color: #7c828a;
+      font-size: 0.85rem;
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+
+    footer a {
+      color: #93c5fd;
+      text-decoration: none;
+    }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 1.9rem; }
+      .hero { padding: 40px 0 28px; }
+      section { padding: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="brand">
+        <span class="sparkle">✦</span>
+        <span>Changma AI</span>
+        <span class="badge">v3 · Gemma 4</span>
+      </div>
+      <a class="btn btn-secondary" href="https://huggingface.co/spaces/dipongkar01/changma-ai-v3" target="_blank" rel="noopener noreferrer">Open Chatbot</a>
+    </header>
+
+    <div class="hero">
+      <div class="hero-tag">জু জু! মুই চাঙমা এআই · 𑄌𑄋𑄴𑄟𑄳𑄦</div>
+      <h1>Changma AI (Chakma AI)</h1>
+      <p>
+        A Chakma language AI chatbot built from scratch by <strong>Dipongkar Chakma</strong>.
+        Currently running Version 3 on Hugging Face Spaces with support for both Bangla script and Romanized Chakma.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://huggingface.co/spaces/dipongkar01/changma-ai-v3" target="_blank" rel="noopener noreferrer">Try Changma AI v3 →</a>
+        <a class="btn btn-secondary" href="https://huggingface.co/dipongkar01/chakma-v3-gemma4-e4b-gguf" target="_blank" rel="noopener noreferrer">View Model (GGUF)</a>
+      </div>
+    </div>
+
+    <section>
+      <h2>How Version 3 Works</h2>
+      <div class="grid">
+        <div class="mini-card">
+          <h3>Fine-tuned Gemma 4 E4B</h3>
+          <p>Quantized to Q4_K_M GGUF format to run efficiently on Hugging Face Spaces.</p>
+        </div>
+        <div class="mini-card">
+          <h3>BM25 RAG</h3>
+          <p>Retrieves relevant context from a curated Chakma knowledge base to ground replies.</p>
+        </div>
+        <div class="mini-card">
+          <h3>Dual-Script Chat UI</h3>
+          <p>Switch between Auto, বাংলা, and Roman modes on both mobile and desktop.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>What Works Well &amp; Current Limitations</h2>
+      <ul>
+        <li><strong>Working well:</strong> Responds in both Bangla script and Romanized Chakma, handles basic arithmetic, translates Chakma phrases to English, and uses BM25 RAG for context.</li>
+        <li><strong>Dataset scarcity:</strong> Quality open-source Chakma text is very limited, so synthetic data gaps still affect output accuracy.</li>
+        <li><strong>Dialect &amp; persona drift:</strong> Some Romanized replies slip into a Chittagonian tone, and conversational data can make the model forget it is an AI.</li>
+        <li><strong>Native Chakma script (𑄌𑄋𑄴𑄟𑄳𑄦):</strong> Most base model tokenizers still have limited native Chakma Unicode support, so v3 operates in Bangla and Roman scripts.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Next Updates (Version 4 &amp; 5+)</h2>
+      <ul>
+        <li>Auditing and cleaning the training dataset to remove Chittagonian mixing.</li>
+        <li>Expanding the Romanized Chakma corpus and adding AI persona training examples.</li>
+        <li>Adding live Bangladesh date/time context and improving RAG scoring.</li>
+        <li>Exploring native Chakma script (𑄌𑄋𑄴𑄟𑄳𑄦) support via transliteration bridging and tokenizer adaptation.</li>
+      </ul>
+    </section>
+
+    <section lang="bn">
+      <h2>বাংলায় পরিচিতি</h2>
+      <p>
+        <strong>চাঙমা এআই (Changma AI / Chakma AI)</strong> হলো দিপংকর চাকমা নির্মিত একটি চাকমা ভাষার এআই চ্যাটবট।
+        লো-রিসোর্স ভাষা হিসেবে চাকমার জন্য প্রস্তুত ডেটাসেট ও টুল প্রায় না থাকলেও ধাপে ধাপে v1 ও v2 পার করে এখন
+        <strong>Version 3</strong> Hugging Face Spaces-এ লাইভ আছে।
+      </p>
+      <p>
+        বাংলা ও রোমান—দুই স্ক্রিপ্টেই এতে কথা বলা যায়। এখনো কিছু ভুল উত্তর বা চাটগাঁইয়া টোনের মিশ্রণ হতে পারে,
+        তবে Version 4 ও 5-এ ডেটাসেট ক্লিনিং, বিশুদ্ধ রোমান চাকমা ডেটা এবং মূল চাঙমা বর্ণমালা (𑄌𑄋𑄴𑄟𑄳𑄦) সাপোর্টের ওপর কাজ করার পরিকল্পনা রয়েছে।
+      </p>
+    </section>
+
+    <footer>
+      Built by <strong>Dipongkar Chakma</strong> ·
+      <a href="https://huggingface.co/spaces/dipongkar01/changma-ai-v3" target="_blank" rel="noopener noreferrer">Changma AI v3 on Hugging Face</a>
+    </footer>
+  </main>
+</body>
+</html>
