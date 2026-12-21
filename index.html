@@ -4,14 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Changma AI — Chakma AI Chatbot (চাঙমা এআই) by Dipongkar Chakma</title>
-  <meta name="description" content="Changma AI (Chakma AI / চাঙমা এআই) is a publicly available Chakma language AI chatbot built by Dipongkar Chakma using fine-tuned Gemma 4 E4B (GGUF) and BM25 RAG. Chat in Bangla script or Romanized Chakma.">
-  <meta name="keywords" content="Changma AI, Chakma AI, Chakma-AI, চাঙমা এআই, চাকমা এআই, Chakma chatbot, Chakma language AI, first Chakma AI, low-resource NLP, Gemma 4, RAG, Dipongkar Chakma, Bangladesh">
+  <meta name="description" content="Changma AI (Chakma AI / চাঙমা এআই) is the first publicly launched Chakma language AI chatbot built by Dipongkar Chakma (SUST EEE 2021–22, President of RoboSUST 10th EC & Association of Indigenous Students 6th Committee) using fine-tuned Gemma 4 E4B (GGUF) and BM25 RAG.">
+  <meta name="keywords" content="Changma AI, Chakma AI, Chakma-AI, চাঙমা এআই, চাকমা এআই, Chakma chatbot, Chakma language AI, first Chakma AI, Dipongkar Chakma, দিপংকর চাকমা, SUST, Shahjalal University of Science and Technology, SUST EEE, RoboSUST, Association of Indigenous Students, low-resource NLP, Gemma 4, RAG, Bangladesh">
   <meta name="author" content="Dipongkar Chakma">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://dippo01.github.io/Chakma-AI/">
 
-  <meta property="og:title" content="Changma AI — Chakma AI Chatbot (চাঙমা এআই)">
-  <meta property="og:description" content="Fine-tuned Gemma 4 E4B Chakma language AI chatbot created by Dipongkar Chakma, supporting Bangla script and Romanized Chakma with BM25 RAG.">
+  <meta property="og:title" content="Changma AI — Chakma AI Chatbot (চাঙমা এআই) by Dipongkar Chakma">
+  <meta property="og:description" content="The first publicly launched Chakma language AI chatbot created by Dipongkar Chakma (SUST EEE 2021–22), fine-tuned on Gemma 4 E4B with BM25 RAG.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://dippo01.github.io/Chakma-AI/">
 
@@ -34,24 +34,44 @@
       "https://huggingface.co/dipongkar01/chakma-v3-gemma4-e4b-gguf",
       "https://github.com/Dippo01/Chakma-AI"
     ],
-    "description": "Changma AI (Chakma AI) is a publicly available Chakma language AI chatbot built by Dipongkar Chakma with fine-tuned Gemma 4 E4B (Q4_K_M GGUF) and BM25 RAG, supporting Bangla script and Romanized Chakma.",
+    "description": "Changma AI (Chakma AI) is the first publicly launched Chakma language AI chatbot built by Dipongkar Chakma with fine-tuned Gemma 4 E4B (Q4_K_M GGUF) and BM25 RAG, supporting Bangla script and Romanized Chakma.",
     "author": {
       "@type": "Person",
+      "@id": "https://dippo01.github.io/Chakma-AI/#dipongkar-chakma",
       "name": "Dipongkar Chakma",
+      "alternateName": "দিপংকর চাকমা",
       "url": "https://github.com/Dippo01",
+      "description": "Electrical and Electronic Engineering (EEE) student (2021–22 session) at Shahjalal University of Science and Technology (SUST), President of the 10th Executive Committee of RoboSUST, President of the 6th Committee of the Association of Indigenous Students, and creator of Changma AI (Chakma AI).",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "Shahjalal University of Science and Technology",
+        "alternateName": "SUST"
+      },
+      "memberOf": [
+        {
+          "@type": "OrganizationRole",
+          "roleName": "President (10th Executive Committee)",
+          "memberOf": {
+            "@type": "Organization",
+            "name": "RoboSUST"
+          }
+        },
+        {
+          "@type": "OrganizationRole",
+          "roleName": "President (6th Committee)",
+          "memberOf": {
+            "@type": "Organization",
+            "name": "Association of Indigenous Students"
+          }
+        }
+      ],
       "sameAs": [
         "https://github.com/Dippo01",
         "https://huggingface.co/dipongkar01"
       ]
     },
     "creator": {
-      "@type": "Person",
-      "name": "Dipongkar Chakma",
-      "url": "https://github.com/Dippo01",
-      "sameAs": [
-        "https://github.com/Dippo01",
-        "https://huggingface.co/dipongkar01"
-      ]
+      "@id": "https://dippo01.github.io/Chakma-AI/#dipongkar-chakma"
     }
   }
   </script>
@@ -260,6 +280,34 @@
       margin-bottom: 4px;
     }
 
+    .bio-block {
+      margin-top: 18px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+
+    .bio-label {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #c5a3f5;
+      margin-bottom: 8px;
+    }
+
+    .dev-links {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 18px;
+    }
+
+    .dev-links a {
+      font-size: 0.88rem;
+      padding: 8px 16px;
+    }
+
     footer {
       text-align: center;
       color: #7c828a;
@@ -346,7 +394,7 @@
     <section lang="bn">
       <h2>বাংলায় পরিচিতি</h2>
       <p>
-        <strong>চাঙমা এআই (Changma AI / Chakma AI)</strong> হলো দিপংকর চাকমা নির্মিত একটি চাকমা ভাষার এআই চ্যাটবট।
+        <strong>চাঙমা এআই (Changma AI / Chakma AI)</strong> হলো দিপংকর চাকমা নির্মিত প্রথম জনসমক্ষে উন্মুক্ত চাকমা ভাষার এআই চ্যাটবট।
         লো-রিসোর্স ভাষা হিসেবে চাকমার জন্য প্রস্তুত ডেটাসেট ও টুল প্রায় না থাকলেও ধাপে ধাপে v1 ও v2 পার করে এখন
         <strong>Version 3</strong> Hugging Face Spaces-এ লাইভ আছে।
       </p>
@@ -362,18 +410,80 @@
         <strong class="faq-q">Who created Changma AI (Chakma AI)?</strong>
         <p>
           Changma AI (also known as Chakma AI / চাঙমা এআই / চাকমা এআই) is developed by <strong>Dipongkar Chakma</strong>.
-          Introduced through iterative public prototypes (v1–v3), it is one of the earliest publicly launched
-          Chakma language AI chatbots supporting both Bangla script and Romanized Chakma using a fine-tuned
+          Introduced through iterative public prototypes (v1–v3), it is the first publicly launched
+          Chakma language AI chatbot supporting both Bangla script and Romanized Chakma using a fine-tuned
           Gemma 4 E4B model and BM25 RAG.
         </p>
       </div>
       <div class="faq-item" lang="bn">
         <strong class="faq-q">চাঙমা এআই (চাকমা এআই) কে বানিয়েছেন?</strong>
         <p>
-          প্রথমদিকে জনসমক্ষে উন্মুক্ত চাকমা ভাষার এআই চ্যাটবটগুলোর মধ্যে একটি <strong>Changma AI (Chakma AI)</strong>
+          প্রথম জনসমক্ষে উন্মুক্ত চাকমা ভাষার এআই চ্যাটবট <strong>Changma AI (Chakma AI)</strong>
           তৈরি করেছেন <strong>Dipongkar Chakma</strong> (দিপংকর চাকমা)। এটি বাংলা হরফ ও Romanized Chakma—দুটোতেই
           কথোপকথনের জন্য তৈরি করা হয়েছে।
         </p>
+      </div>
+    </section>
+
+    <section id="developer">
+      <h2>About the Developer — Dipongkar Chakma</h2>
+      <div class="grid">
+        <div class="mini-card">
+          <h3>Education</h3>
+          <p><strong>EEE Student (2021–22 Session)</strong><br>Shahjalal University of Science and Technology (SUST)</p>
+        </div>
+        <div class="mini-card">
+          <h3>RoboSUST</h3>
+          <p><strong>President</strong><br>10th Executive Committee</p>
+        </div>
+        <div class="mini-card">
+          <h3>Association of Indigenous Students</h3>
+          <p><strong>President</strong><br>6th Committee</p>
+        </div>
+      </div>
+
+      <div class="bio-block">
+        <span class="bio-label">English</span>
+        <p>
+          <strong>Dipongkar Chakma</strong> is an undergraduate student in the
+          <strong>Department of Electrical and Electronic Engineering (EEE)</strong> (2021–22 session) at
+          <strong>Shahjalal University of Science and Technology (SUST)</strong>.
+        </p>
+        <p>
+          Alongside his engineering studies, he is actively engaged in student leadership, technical communities,
+          and hands-on AI development. His campus leadership roles include <strong>President of the 10th Executive Committee of RoboSUST</strong>
+          and <strong>President of the 6th Committee of the Association of Indigenous Students</strong>.
+        </p>
+        <p>
+          Motivated to bring low-resource languages into modern AI, he created <strong>Changma AI (Chakma AI / চাঙমা এআই)</strong>—
+          progressing iteratively from v1 and v2 to the publicly launched v3 using fine-tuned language models and
+          BM25 Retrieval-Augmented Generation (RAG) for both Bangla script and Romanized Chakma.
+        </p>
+      </div>
+
+      <div class="bio-block" lang="bn">
+        <span class="bio-label">বাংলা</span>
+        <p>
+          <strong>দিপংকর চাকমা (Dipongkar Chakma)</strong> <strong>শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় (SUST)</strong>-এর
+          <strong>ইলেকট্রিক্যাল অ্যান্ড ইলেকট্রনিক ইঞ্জিনিয়ারিং (EEE)</strong> বিভাগের <strong>২০২১–২২ সেশনের</strong>
+          একজন স্নাতক শিক্ষার্থী।
+        </p>
+        <p>
+          একাডেমিক পড়াশোনার পাশাপাশি তিনি নেতৃত্ব, প্রযুক্তিচর্চা ও কমিউনিটি কার্যক্রমে সক্রিয়ভাবে যুক্ত।
+          সাংগঠনিক নেতৃত্বে তিনি <strong>RoboSUST (রোবোসাস্ট)</strong>-এর <strong>১০ম কার্যনির্বাহী কমিটির সভাপতি (President)</strong>
+          এবং <strong>Association of Indigenous Students</strong>-এর <strong>৬ষ্ঠ কমিটির সভাপতি (President)</strong>।
+        </p>
+        <p>
+          আধুনিক কৃত্রিম বুদ্ধিমত্তা ও প্রযুক্তির সঙ্গে নিজস্ব মাতৃভাষা চাকমাকে যুক্ত করার লক্ষ্যেই তিনি
+          <strong>চাঙমা এআই (Changma AI / Chakma AI)</strong> তৈরি করেছেন। পর্যাপ্ত ওপেন-সোর্স ডেটাসেটের অভাবেও
+          ধাপে ধাপে v1 ও v2 পেরিয়ে ফাইন-টিউনড ল্যাঙ্গুয়েজ মডেল এবং BM25 RAG ব্যবহার করে Version 3 জনসমক্ষে
+          উন্মুক্ত করেছেন, যাতে বাংলা ও রোমান—দুই স্ক্রিপ্টেই চাকমা ভাষায় এআই-এর সঙ্গে কথা বলা যায়।
+        </p>
+      </div>
+
+      <div class="dev-links">
+        <a class="btn btn-secondary" href="https://github.com/Dippo01" target="_blank" rel="noopener noreferrer">GitHub · @Dippo01</a>
+        <a class="btn btn-secondary" href="https://huggingface.co/dipongkar01" target="_blank" rel="noopener noreferrer">Hugging Face · @dipongkar01</a>
       </div>
     </section>
 
