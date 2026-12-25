@@ -10,7 +10,7 @@
 
 - **Live Chatbot (Hugging Face Space):** https://huggingface.co/spaces/dipongkar01/changma-ai-v3
 - **Model Weights (GGUF):** https://huggingface.co/dipongkar01/chakma-v3-gemma4-e4b-gguf
-- **Official Project Website:** https://dippo01.github.io/Chakma-AI/
+- **Official Project Website:** https://dipongkar01.github.io/Chakma-AI/
 - **GitHub Repository:** https://github.com/Dippo01/Chakma-AI
 
 ## Key Features (v3)
@@ -49,7 +49,7 @@ Motivated to bring low-resource languages into modern AI, he developed **Changma
 
 আধুনিক কৃত্রিম বুদ্ধিমত্তা ও প্রযুক্তির সঙ্গে মাতৃভাষা চাকমাকে যুক্ত করার লক্ষ্যেই তিনি ধাপে ধাপে v1 ও v2 পেরিয়ে ফাইন-টিউনড ল্যাঙ্গুয়েজ মডেল এবং BM25 RAG ব্যবহার করে **Changma AI v3** জনসমক্ষে উন্মুক্ত করেছেন, যাতে বাংলা ও রোমান—দুই স্ক্রিপ্টেই চাকমা ভাষায় কথা বলা যায়।
 
-- **GitHub:** [@Dippo01](https://github.com/Dippo01)
+- **GitHub:** [@Dippo01](https://github.com/dipongkar01)
 - **Hugging Face:** [@dipongkar01](https://huggingface.co/dipongkar01)
 
 ## Keywords
