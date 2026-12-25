@@ -49,7 +49,7 @@ Motivated to bring low-resource languages into modern AI, he developed **Changma
 
 আধুনিক কৃত্রিম বুদ্ধিমত্তা ও প্রযুক্তির সঙ্গে মাতৃভাষা চাকমাকে যুক্ত করার লক্ষ্যেই তিনি ধাপে ধাপে v1 ও v2 পেরিয়ে ফাইন-টিউনড ল্যাঙ্গুয়েজ মডেল এবং BM25 RAG ব্যবহার করে **Changma AI v3** জনসমক্ষে উন্মুক্ত করেছেন, যাতে বাংলা ও রোমান—দুই স্ক্রিপ্টেই চাকমা ভাষায় কথা বলা যায়।
 
-- **GitHub:** [@Dippo01](https://github.com/dipongkar01)
+- **GitHub:** [@dipongkar01](https://github.com/dipongkar01)
 - **Hugging Face:** [@dipongkar01](https://huggingface.co/dipongkar01)
 
 ## Keywords
